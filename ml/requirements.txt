@@ -1,0 +1,8 @@
+# HunarSetu U2-Net background-removal inference service
+# Install in the Kaggle notebook environment (GPU-enabled session).
+rembg[gpu]
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+requests
